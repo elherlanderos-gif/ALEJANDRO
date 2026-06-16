@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unión de Proyectos: Marco Jurídico e Informática</title>
+
+<style>
+/* ======================================================================= */
+/* ESTILOS DEL MENÚ SELECTOR PRINCIPAL (NO INTERFIERE CON NINGÚN HTML)   */
+/* ======================================================================= */
+.selector-principal-contenedor {
+    background-color: #0b132b;
+    padding: 20px 10px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 99999;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.5);
+    font-family: Arial, sans-serif;
+}
+
+.selector-principal-contenedor p {
+    color: #ffffff;
+    margin: 0 0 12px 0;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.interfaz-botones {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.btn-interfaz-principal {
+    background: linear-gradient(135deg, #3a86ff, #0056b3);
+    color: white;
+    padding: 14px 28px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+    text-decoration: none; /* Asegura que el botón enlace mantenga el estilo */
+}
+
+.btn-interfaz-principal:hover {
+    background: linear-gradient(135deg, #0056b3, #3a86ff);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(58, 134, 255, 0.4);
+}
+
+.btn-interfaz-principal.activo {
+    background: linear-gradient(135deg, #ff007f, #b50056);
+    box-shadow: 0 6px 12px rgba(255, 0, 127, 0.4);
+}
+
+/* Controladores de visibilidad absoluta de los archivos */
+.contenedor-archivo-fuera {
+    display: none;
+}
+
+.contenedor-archivo-fuera.visible {
+    display: block;
+}
+</style>
+</head>
+<body>
+
+    <div class="selector-principal-contenedor">
+        <p>Panel de Navegación Principal</p>
+        <div class="interfaz-botones">
+            <button class="btn-interfaz-principal activo" onclick="cambiarSeccion('seccion-uwu', this)">Boton 1: Apartado 1.2</button>
+            <a href="./AE1.1/Pagina principal.html" class="btn-interfaz-principal" style="display: inline-block; text-align: center;">Boton 2: Apartado 1.1</a>
+            <a href="./AE2.2/INICIO.HTML" class="btn-interfaz-principal" style="display: inline-block; text-align: center;">Boton 3: Apartado 2.2</a>
+            <a href="./Video/VID-20260610-WA0023(1).mp4" class="btn-interfaz-principal" target="_blank">Ver Video</a>
+       </div>
+    </div>
+
+
+    <div id="seccion-uwu" class="contenedor-archivo-fuera visible">
+        <style>
+        #seccion-uwu *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+        #seccion-uwu body_falso{
+            display: block;
+            font-family: Arial, sans-serif;
+            background:#f4f6f9;
+            color:#222;
+            line-height:1.6;
+        }
+        #seccion-uwu html{
+            scroll-behavior:smooth;
+        }
+        #seccion-uwu nav{
+            background:#002244;
+            padding:15px;
+            position:sticky;
+            top:78px;
+            z-index:999;
+        }
+        #seccion-uwu nav ul{
+            display:flex;
+            justify-content:center;
+            flex-wrap:wrap;
+            gap:15px;
+            list-style:none;
+        }
+        #seccion-uwu nav a{
+            color:white;
+            text-decoration:none;
+            font-weight:bold;
+            transition:0.3s;
+        }
+        #seccion-uwu nav a:hover{
+            color:#38bdf8;
+        }
+        #seccion-uwu header{
+            background:linear-gradient(135deg,#003366,#00509e);
+            color:white;
+            text-align:center;
+            padding:50px 20px;
+        }
+        #seccion-uwu header h1{
+            font-size:40px;
+            margin-bottom:10px;
+            color: white;
+            text-shadow: none;
+        }
+        #seccion-uwu header p{
+            font-size:18px;
+        }
+        #seccion-uwu section{
+            background:white;
+            margin:25px auto;
+            padding:25px;
+            width:90%;
+            border-radius:15px;
+            box-shadow:0 0 12px rgba(0,0,0,0.1);
+        }
+        #seccion-uwu h2{
+            color:#003366;
+            margin-bottom:15px;
+            border-left:6px solid #00509e;
+            padding-left:10px;
+            background: none;
+            border-radius: 0;
+            padding-top: 0;
+            margin-top: 0;
+        }
+        #seccion-uwu h3{
+            color:#00509e;
+            margin-top:15px;
+            margin-bottom:10px;
+        }
+        #seccion-uwu p{
+            margin-bottom:15px;
+        }
+        #seccion-uwu ul{
+            margin-left:25px;
+        }
+        #seccion-uwu table{
+            width:100%;
+            border-collapse:collapse;
+            margin-top:15px;
+        }
+        #seccion-uwu table, #seccion-uwu th, #seccion-uwu td{
+            border:1px solid #444;
+        }
+        #seccion-uwu th{
+            background:#003366;
+            color:white;
+        }
+        #seccion-uwu th, #seccion-uwu td{
+            padding:10px;
+        }
+        #seccion-uwu .caja{
+            background:#eef4ff;
+            padding:15px;
+            border-left:6px solid #003366;
+            border-radius:8px;
+            margin-top:10px;
+        }
+        
+        /* ======================================================================= */
+        /* ESTILOS OPTIMIZADOS PARA EL MAPA MENTAL PROFESIONAL                     */
+        /* ======================================================================= */
+        #seccion-uwu .mind-map-wrapper {
+            position: relative;
+            width: 100%;
+            max-width: 1200px;
+            height: 750px;
+            margin: 30px auto;
+            background: #f8fafc;
+            border-radius: 20px;
+            border: 2px dashed #cbd5e1;
+            overflow: visible;
+        }
+        #seccion-uwu .node-central {
+            background: linear-gradient(135deg, #1e293b, #0f172a);
+            color: #ffffff;
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            font-weight: 800;
+            font-size: 16px;
+            letter-spacing: 0.5px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 50;
+            box-shadow: 0 10px 25px rgba(15, 23, 42, 0.4);
+            border: 4px solid #ffffff;
+        }
+        #seccion-uwu .node {
+            position: absolute;
+            background: #ffffff;
+            width: 240px;
+            padding: 16px;
+            border-radius: 14px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+            z-index: 10;
+            transition: transform 0.3s ease;
+            font-family: Arial, sans-serif;
+        }
+        #seccion-uwu .node:hover {
+            transform: scale(1.04);
+            box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+        }
+        #seccion-uwu .node strong {
+            display: block;
+            font-size: 15px;
+            margin-bottom: 6px;
+            color: #1e293b;
+        }
+        #seccion-uwu .node p {
+            font-size: 12.5px;
+            color: #64748b;
+            margin: 0;
+            line-height: 1.4;
+        }
+        #seccion-uwu .benefit-node {
+            border-left: 6px solid #10b981;
+            border-top: none;
+        }
+        #seccion-uwu .fault-node {
+            border-left: 6px solid #ef4444;
+            border-top: none;
+        }
+        
+        #seccion-uwu .b1 { top: 60px; left: 80px; }
+        #seccion-uwu .b2 { top: 220px; left: 20px; }
+        #seccion-uwu .b3 { bottom: 220px; left: 20px; }
+        #seccion-uwu .b4 { bottom: 60px; left: 80px; }
+        
+        #seccion-uwu .f1 { top: 60px; right: 80px; }
+        #seccion-uwu .f2 { top: 220px; right: 20px; }
+        #seccion-uwu .f3 { bottom: 220px; right: 20px; }
+        #seccion-uwu .f4 { bottom: 60px; right: 80px; }
+        
+        #seccion-uwu .svg-lines {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: 1;
+            pointer-events: none;
+        }
+        #seccion-uwu .svg-lines line {
+            stroke: #94a3b8;
+            stroke-width: 2.5;
+            stroke-dasharray: 6 4;
+        }
+        #seccion-uwu .law-tag {
+            display: inline-block;
+            margin-top: 8px;
+            background: #e0f2fe;
+            color: #0369a1;
+            padding: 3px 8px;
+            border-radius: 6px;
+            font-size: 11px;
+            font-weight: 700;
+        }
+        
+        #seccion-uwu .noticia{
+            background:#fff;
+            margin-top:20px;
+            padding:20px;
+            border-radius:12px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+        #seccion-uwu .noticia img{
+            width:100%;
+            border-radius:10px;
+            margin-bottom:15px;
+        }
+        #seccion-uwu .fecha{
+            color:gray;
+            font-size:14px;
+        }
+        #seccion-uwu footer{
+            background:#002244;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:30px;
+        }
+        
+        @media(max-width:1200px){
+            #seccion-uwu .mind-map-wrapper { height: auto; background: none; border: none; padding: 10px; }
+            #seccion-uwu .node { position: static; width: 100%; margin: 15px 0; }
+            #seccion-uwu .node-central { position: static; transform: none; margin: 20px auto; }
+            #seccion-uwu .svg-lines { display: none; }
+        }
+        </style>
+
+        <div class="body_falso">
+            <nav>
+                <ul>
+                    <li><a href="#sexenios">Sexenios</a></li>
+                    <li><a href="#normatividad">Normatividad</a></li>
+                    <li><a href="#seguridad">Seguridad Informática</a></li>
+                    <li><a href="#mapa">Mapa Mental</a></li>
+                    <li><a href="#periodico">Periódico Digital</a></li>
+                </ul>
+            </nav>
+
+            <header>
+                <h1>Proyecto Integrado de Informática</h1>
+                <p>Sexenios Tecnocráticos, Normatividad Informática y Delitos Digitales</p>
+            </header>
+
+            <section id="sexenios">
+                <h2>Causas y Consecuencias de los Sexenios Tecnocráticos 1982-2000</h2>
+                <p>Los sexenios tecnocráticos transformaron a México mediante privatizaciones, TLCAN y reformas económicas impulsadas por organismos internacionales.</p>
+                <h3>Gobiernos Tecnocráticos</h3>
+                <table>
+                    <tr><th>Gobierno</th><th>Decisión Clave</th><th>Objetivo</th></tr>
+                    <tr><td>Miguel de la Madrid</td><td>Privatizaciones y ajuste económico</td><td>Reducir inflación</td></tr>
+                    <tr><td>Carlos Salinas</td><td>TLCAN y privatización bancaria</td><td>Atraer inversión</td></tr>
+                    <tr><td>Ernesto Zedillo</td><td>Fobaproa y autonomía de Banxico</td><td>Estabilidad financiera</td></tr>
+                </table>
+                <h3>Impactos Sociales</h3>
+                <ul>
+                    <li>Pérdida del poder adquisitivo.</li>
+                    <li>Aumento de pobreza.</li>
+                    <li>Crecimiento de informalidad.</li>
+                    <li>Mayor desigualdad económica.</li>
+                </ul>
+            </section>
+
+            <section id="normatividad">
+                <h2>Aplicación de la Normatividad Informática</h2>
+                <div class="caja">Una licencia de software es un permiso legal para utilizar programas informáticos bajo reglas establecidas por el autor o empresa.</div>
+                <h3>Elementos de una Licencia</h3>
+                <table>
+                    <tr><th>Elemento</th><th>Descripción</th></tr>
+                    <tr><td>Licenciante</td><td>Propietario del software.</td></tr>
+                    <tr><td>Licenciatario</td><td>Usuario autorizado.</td></tr>
+                    <tr><td>Plazo</td><td>Tiempo de uso.</td></tr>
+                    <tr><td>Precio</td><td>Costo legal del software.</td></tr>
+                </table>
+            </section>
+
+            <section id="seguridad">
+                <h2>Seguridad Informática y Normatividad Legal</h2>
+                <div class="caja"><p>La seguridad informática permite proteger los equipos de cómputo, la información digital y los sistemas frente a amenazas tecnológicas, ataques cibernéticos y accesos no autorizados.</p></div>
+                <h3>Riesgos para las Empresas</h3>
+                <table>
+                    <tr><th>Riesgo</th><th>Descripción</th></tr>
+                    <tr><td>Pérdida de información</td><td>Daño o eliminación de archivos importantes.</td></tr>
+                    <tr><td>Robo de datos</td><td>Acceso ilegal a información de clientes y empleados.</td></tr>
+                    <tr><td>Ataques cibernéticos</td><td>Virus, malware, ransomware y hackers.</td></tr>
+                    <tr><td>Pérdidas económicas</td><td>Fraudes digitales y daños financieros.</td></tr>
+                    <tr><td>Daño reputacional</td><td>Pérdida de confianza de clientes y socios.</td></tr>
+                    <tr><td>Problemas legales</td><td>Demandas por fuga de información.</td></tr>
+                </table>
+                <h3>Riesgos para los Usuarios</h3>
+                <ul>
+                    <li>Robo de información personal y contraseñas.</li>
+                    <li>Fraudes en línea y estafas digitales.</li>
+                    <li>Suplantación de identidad.</li>
+                    <li>Pérdida de dinero por ataques cibernéticos.</li>
+                    <li>Virus y malware en dispositivos.</li>
+                    <li>Filtración de datos privados.</li>
+                    <li>Ciberacoso y ciberbullying.</li>
+                    <li>Pérdida de acceso a cuentas importantes.</li>
+                    <li>Espionaje digital no autorizado.</li>
+                    <li>Phishing y páginas falsas.</li>
+                </ul>
+                <h3>Medidas de Seguridad</h3>
+                <div class="caja">
+                    <ul>
+                        <li>Utilizar contraseñas seguras y complejas.</li>
+                        <li>Cambiar contraseñas periódicamente.</li>
+                        <li>Activar autenticación en dos pasos.</li>
+                        <li>Mantener actualizado el sistema operativo.</li>
+                        <li>Instalar antivirus y firewall.</li>
+                        <li>No compartir usuarios ni contraseñas.</li>
+                        <li>Bloquear el equipo cuando no se use.</li>
+                        <li>Realizar respaldos constantes de información.</li>
+                    </ul>
+                </div>
+                <h3>Código Penal Federal (Artículos 367 al 370)</h3>
+                <table>
+                    <tr><th>Artículo</th><th>Contenido</th></tr>
+                    <tr><td>367</td><td>Define legalmente el robo.</td></tr>
+                    <tr><td>368</td><td>Explica casos considerados robo.</td></tr>
+                    <tr><td>369</td><td>Indica cuándo el robo se considera realizado.</td></tr>
+                    <tr><td>370</td><td>Establece sanciones según el valor robado.</td></tr>
+                </table>
+                <h3>¿Qué es una Licencia de Software?</h3>
+                <p>Una licencia de software es un permiso legal que establece cómo puede utilizarse un programa informático, incluyendo derechos, restricciones y condiciones de uso.</p>
+                <h3>Elementos de una Licencia de Software</h3>
+                <table>
+                    <tr><th>Elemento</th><th>Descripción</th></tr>
+                    <tr><td>Propietario</td><td>Persona o empresa dueña del software.</td></tr>
+                    <tr><td>Usuario</td><td>Persona autorizada para usar el programa.</td></tr>
+                    <tr><td>Permisos</td><td>Acciones permitidas con el software.</td></tr>
+                    <tr><td>Restricciones</td><td>Acciones prohibidas sin autorización.</td></tr>
+                    <tr><td>Duración</td><td>Tiempo de validez de la licencia.</td></tr>
+                    <tr><td>Costo</td><td>Precio o pago por el uso del software.</td></tr>
+                    <tr><td>Responsabilidades</td><td>Obligaciones legales del usuario y proveedor.</td></tr>
+                </table>
+                <h3>Conceptos Importantes</h3>
+                <div class="caja">
+                    <p><strong>Licenciante:</strong> Persona o empresa propietaria del software.</p>
+                    <p><strong>Licenciatario:</strong> Usuario autorizado para utilizar el software.</p>
+                    <p><strong>Plazo:</strong> Tiempo durante el cual la licencia es válida.</p>
+                    <p><strong>Precio:</strong> Pago económico requerido para el uso legal del software.</p>
+                </div>
+                <h3>Rol de un Licenciado</h3>
+                <p>Un licenciado es un profesional preparado para aplicar conocimientos, resolver problemas y contribuir al desarrollo de la sociedad o empresa de forma ética y responsable.</p>
+                <h3>Normativas Aplicadas al Equipo de Cómputo</h3>
+                <table>
+                    <tr><th>Normativa</th><th>Función</th></tr>
+                    <tr><td>Responsabilidad</td><td>Define quién administra y resguarda los equipos.</td></tr>
+                    <tr><td>Respaldo y limpieza</td><td>Mantenimiento físico y seguridad de información.</td></tr>
+                    <tr><td>Servicios institucionales</td><td>Uso correcto de red, software y recursos.</td></tr>
+                    <tr><td>Adquisiciones</td><td>Compra y actualización de hardware y suministros.</td></tr>
+                </table>
+            </section>
+
+            <section id="mapa">
+                <h2>Mapa Mental: Licencias de Software</h2>
+                <div class="mind-map-wrapper">
+                    <svg class="svg-lines">
+                        <line x1="600" y1="400" x2="250" y2="150"/>
+                        <line x1="600" y1="400" x2="140" y2="320"/>
+                        <line x1="600" y1="400" x2="140" y2="520"/>
+                        <line x1="600" y1="400" x2="250" y2="700"/>
+                        <line x1="600" y1="400" x2="950" y2="150"/>
+                        <line x1="600" y1="400" x2="1060" y2="320"/>
+                        <line x1="600" y1="400" x2="1060" y2="520"/>
+                        <line x1="600" y1="400" x2="950" y2="700"/>
+                    </svg>
+                    <div class="node-central">LICENCIA<br>DE<br>SOFTWARE</div>
+                    <div class="node benefit-node b1"><strong>Respaldo Legal</strong><p>Protección jurídica y derechos de autor.</p><span class="law-tag">Art. 103</span></div>
+                    <div class="node benefit-node b2"><strong>Copia de Respaldo</strong><p>Permite guardar copias de seguridad.</p><span class="law-tag">Art. 105</span></div>
+                    <div class="node benefit-node b3"><strong>Actualizaciones</strong><p>Acceso a mejoras y seguridad.</p><span class="law-tag">Art. 101</span></div>
+                    <div class="node benefit-node b4"><strong>Seguridad</strong><p>Protección contra malware.</p><span class="law-tag">ISO 19770</span></div>
+                    <div class="node fault-node f1"><strong>Piratería</strong><p>Distribución ilegal de software.</p><span class="law-tag">Art. 231</span></div>
+                    <div class="node fault-node f2"><strong>Ingeniería Inversa</strong><p>Modificar código sin autorización.</p><span class="law-tag">Art. 106</span></div>
+                    <div class="node fault-node f3"><strong>Uso Excedente</strong><p>Uso en más equipos de los permitidos.</p><span class="law-tag">Ley Industrial</span></div>
+                    <div class="node fault-node f4"><strong>Multas Penales</strong><p>Sanciones económicas y prisión.</p><span class="law-tag">Art. 424</span></div>
+                </div>
+            </section>
+
+            <section id="periodico">
+                <h2>Periódico Digital - Delitos Informáticos</h2>
+                <div class="noticia">
+                    <img src="https://images.unsplash.com/photo-1510511459019-5dda7724fd87?q=80&w=1200">
+                    <h3>Robo de cuentas en redes sociales</h3>
+                    <p class="fecha">Semana 1</p>
+                    <p>Los delincuentes utilizan páginas falsas y phishing para robar contraseñas y datos personales.</p>
+                    <p>Las sanciones incluyen multas y prisión dependiendo del daño causado.</p>
+                </div>
+                <div class="noticia">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200">
+                    <h3>Ciberacoso en plataformas digitales</h3>
+                    <p class="fecha">Semana 2</p>
+                    <p>El ciberacoso afecta a jóvenes mediante amenazas y mensajes ofensivos.</p>
+                    <p>La Ley Olimpia protege a las víctimas de violencia digital.</p>
+                </div>
+                <div class="noticia">
+                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1200">
+                    <h3>Hackeo a empresas</h3>
+                    <p class="fecha">Semana 3</p>
+                    <p>Hackers acceden ilegalmente a bases de datos y sistemas empresariales.</p>
+                    <p>Las empresas pueden denunciar y exigir reparación de daños.</p>
+                </div>
+            </section>
+
+            <footer>Proyecto Integrado de Informática | CONALEP</footer>
+        </div>
+    </div>
+
+
+    <div id="seccion-principal" class="contenedor-archivo-fuera">
+        <style>
+        #seccion-principal .nav-botones {
+            background: #052136;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 78px;
+            z-index: 1000;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+        }
+        #seccion-principal .btn-nav {
+            background-color: #2563eb;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 14px;
+            transition: background 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+        #seccion-principal .btn-nav:hover {
+            background-color: #1d4ed8;
+            color: #ffffff;
+        }
+        #seccion-principal .body_falso2{
+            display: block;
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 40px;
+            line-height:1.7;
+            background-image: url('https://img.freepik.com/fotos-premium/tabla-circuito-futurista-abstracta-alta-tecnologia-informatica-fondo-color-azul-concepto-tecnologia-digital-hitech_1029473-58368.jpg');
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+        }
+        #seccion-principal h1{
+            text-align:center;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+            margin-top: 20px;
+        }
+        #seccion-principal h2{
+            background:#0a3d62;
+            color:white;
+            padding:10px;
+            border-radius: 5px 5px 0 0;
+            margin-top: 0;
+        }
+        #seccion-principal h3{
+            color:#0a3d62;
+        }
+        #seccion-principal section{
+            background: rgba(255, 255, 255, 0.9);
+            padding:25px;
+            margin-bottom:25px;
+            border-radius:10px;
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+        }
+        #seccion-principal ul {
+            padding-left: 20px;
+        }
+        </style>
+
+        <div class="body_falso2">
+            <div class="nav-botones">
+                <a href="HOLA.HTML" class="btn-nav">HOLA.HTML</a>
+                <a href="mapa.html" class="btn-nav">MAPA.HTML</a>
+                <a href="!DOCTYPE.html" class="btn-nav">!DOCTYPE.HTML</a>
+                <a href="DERECHOS.HTML" class="btn-nav">DERECHOS.HTML</a>
+                <a href="informatica.html" class="btn-nav">INFORMATICA.HTML</a>
+            </div>
+
+            <h1>Marco Jurídico del Derecho Informático en México</h1>
+
+            <section>
+                <h2>1.1 Identificación del marco jurídico del derecho informático</h2>
+                <p>El derecho informático es la rama del derecho encargada de regular el uso de las tecnologías de la información, los sistemas computacionales, internet y el tratamiento de datos digitales. Su objetivo principal es garantizar el uso correcto de la información, proteger los derechos de los usuarios y establecer sanciones cuando se cometen delitos informáticos.</p>
+                <p>En México, el derecho informático se encuentra regulado por diversas leyes como la Constitución Política de los Estados Unidos Mexicanos, el Código Penal Federal, la Ley Federal de Protección de Datos Personales, la Ley Federal del Derecho de Autor y otras normas relacionadas con el uso de la tecnología.</p>
+            </section>
+
+            <section>
+                <h2>A. Definición del sistema de derecho informático</h2>
+                <h3>Informática Jurídica</h3>
+                <p>La informática jurídica es la aplicación de herramientas tecnológicas en el ámbito del derecho. Permite almacenar, organizar y consultar grandes cantidades de información legal de manera rápida y eficiente. Gracias a la informática jurídica se pueden consultar leyes, jurisprudencias, sentencias y documentos legales mediante sistemas informáticos.</p>
+                <h3>Derecho Informático</h3>
+                <p>El derecho informático es el conjunto de normas jurídicas que regulan el uso de la tecnología, las computadoras, el software, internet y la información digital. También regula los delitos informáticos, la protección de datos personales, la propiedad intelectual del software y el comercio electrónico.</p>
+                <h3>Política Informática</h3>
+                <p>La política informática se refiere a las estrategias y decisiones que toman los gobiernos o instituciones para promover el desarrollo tecnológico, regular el uso de las tecnologías y garantizar la seguridad de la información. Incluye programas de digitalización, protección de datos y desarrollo de infraestructura tecnológica.</p>
+                <h3>Legislación Informática</h3>
+                <p>La legislación informática es el conjunto de leyes y normas que regulan el uso de las tecnologías de la información. Estas leyes establecen derechos, obligaciones y sanciones relacionadas con el uso de computadoras, redes informáticas y datos digitales.</p>
+            </section>
+
+            <section>
+                <h2>B. Delitos o faltas administrativas aplicables al usuario</h2>
+                <h3>Artículo 6 de la Constitución</h3>
+                <p>Este artículo establece el derecho de acceso a la información pública. También reconoce la importancia de proteger los datos personales de los ciudadanos, garantizando que la información privada no sea utilizada sin autorización.</p>
+                <h3>Artículo 8 de la Constitución</h3>
+                <p>Reconoce el derecho de petición, el cual permite a los ciudadanos solicitar información o realizar peticiones a las autoridades. En la actualidad este derecho también puede ejercerse mediante medios electrónicos o plataformas digitales.</p>
+                <h3>Artículo 7 de la Constitución</h3>
+                <p>Garantiza la libertad de expresión y el derecho a difundir ideas a través de cualquier medio, incluyendo internet y redes sociales. Sin embargo, este derecho debe ejercerse con respeto a la ley y sin afectar los derechos de otras personas.</p>
+                <h3>Artículo 16 de la Constitución</h3>
+                <p>Este artículo protege la privacidad de las personas y establece que las comunicaciones privadas no pueden ser intervenidas sin autorización legal. Esto incluye correos electrónicos, mensajes y cualquier forma de comunicación digital.</p>
+                <h3>Artículo 285 del Código Penal Federal</h3>
+                <p>Establece sanciones para quienes dañen o destruyan propiedad ajena. En el ámbito informático puede aplicarse cuando se dañan equipos de cómputo o dispositivos tecnológicos.</p>
+                <h3>Artículo 576 del Código Penal Federal</h3>
+                <p>Este artículo se relaciona con delitos que afectan sistemas o medios de comunicación, incluyendo aquellos realizados mediante tecnologías digitales.</p>
+            </section>
+
+            <section>
+                <h2>Criptografía y su legislación</h2>
+                <p>La criptografía es una técnica utilizada para proteger la información mediante el uso de algoritmos matemáticos que convierten los datos en códigos difíciles de interpretar sin una clave de acceso.</p>
+                <h3>Criptografía asimétrica</h3>
+                <p>Es un método de seguridad que utiliza dos claves: una clave pública para cifrar la información y una clave privada para descifrarla.</p>
+                <h3>Función Hash</h3>
+                <p>Es un algoritmo que transforma un conjunto de datos en una cadena única de caracteres. Se utiliza para verificar la integridad de la información y asegurar que los datos no han sido modificados.</p>
+                <h3>Firma electrónica</h3>
+                <p>La firma electrónica permite identificar a una persona en documentos digitales y tiene la misma validez legal que una firma manuscrita en muchos casos.</p>
+                <h3>Beneficios de la firma electrónica</h3>
+                <ul>
+                    <li>Permite realizar trámites en línea de forma segura.</li>
+                    <li>Reduce el uso de papel y procesos administrativos.</li>
+                    <li>Facilita las transacciones electrónicas.</li>
+                    <li>Garantiza autenticidad y seguridad en documentos digitales.</li>
+                </ul>
+                <h3>Certificado Digital</h3>
+                <p>Es un documento electrónico emitido por una autoridad certificadora que vincula la identidad de una persona con una clave pública.</p>
+            </section>
+
+            <section>
+                <h2>C. Delitos aplicables a la información</h2>
+                <h3>Artículo 211 Bis 1</h3>
+                <p>Sanciona a quien acceda sin autorización a sistemas o equipos de informática protegidos por mecanismos de seguridad.</p>
+                <h3>Artículo 211 Bis 3</h3>
+                <p>Establece sanciones para quienes modifiquen, destruyan o provoquen pérdida de información contenida en sistemas informáticos.</p>
+                <h3>Definiciones de datos</h3>
+                <p><b>Datos personales:</b> Información que identifica a una persona.</p>
+                <p><b>Datos sensibles:</b> Información relacionada con aspectos íntimos como salud, religión o ideología.</p>
+                <p><b>Base de datos:</b> Conjunto organizado de información almacenada digitalmente.</p>
+                <p><b>Tratamiento de datos:</b> Cualquier operation realizada con datos como recopilación, almacenamiento o uso.</p>
+                <h3>Robo de datos y acceso no autorizado</h3>
+                <p>El robo de datos consiste en obtener información privada sin autorización. Este delito puede incluir copiar archivos confidenciales, robar contraseñas o interceptar comunicaciones.</p>
+                <h3>Virus informáticos</h3>
+                <p>Los virus informáticos son programas maliciosos diseñados para dañar sistemas o robar información. Pueden clasificarse como virus, gusanos, troyanos o spyware.</p>
+            </section>
+
+            <section>
+                <h2>1.2 Marco jurídico del software y equipo de cómputo</h2>
+                <h3>Piratería de software</h3>
+                <p>La piratería consiste en copiar o distribuir software sin autorización del propietario de los derechos. Esto representa una violación a la propiedad intelectual y puede generar sanciones legales.</p>
+                <h3>Tipos de piratería</h3>
+                <ul>
+                    <li>Piratería de usuario final</li>
+                    <li>Piratería en internet</li>
+                    <li>Carga ilegal en discos duros</li>
+                    <li>Uso excesivo del servidor</li>
+                    <li>Falsificación de software</li>
+                </ul>
+                <h3>Ley Federal del Derecho de Autor</h3>
+                <p>Esta ley protege las obras intelectuales, incluyendo los programas de cómputo. Los artículos 101 al 106 establecen la protección del software como obra intelectual.</p>
+                <p>Los artículos 111 al 113 establecen sanciones por violar los derechos de autor.</p>
+            </section>
+
+            <section>
+                <h3>Acceso no autorizado a sistemas</h3>
+                <p><b>Sabotaje informático:</b> Daño intencional a sistemas informáticos.</p>
+                <p><b>Fraude informático:</b> Uso de sistemas para obtener beneficios económicos ilegales.</p>
+                <p><b>Espionaje informático:</b> Robo o filtración de información confidencial.</p>
+                <p>Estos delitos están regulados en los artículos 211 Bis 1 al 7 del Código Penal Federal.</p>
+            </section>
+
+            <section>
+                <h3>Autoría y creación de software</h3>
+                <p>Los programas de cómputo son considerados obras intelectuales y están protegidos por la legislación mexicana.</p>
+                <p><b>Propiedad intelectual:</b> protege creaciones como software y obras digitales.</p>
+                <p><b>Propiedad industrial:</b> protege patentes, marcas y diseños.</p>
+                <p>Para registrar un software en México se debe presentar una solicitud ante el Instituto Nacional del Derecho de Autor (INDAUTOR).</p>
+            </section>
+
+            <section>
+                <h3>Normativas aplicables al equipo de cómputo</h3>
+                <ul>
+                    <li>Uso responsable del equipo</li>
+                    <li>Respaldo de información</li>
+                    <li>Mantenimiento y limpieza</li>
+                    <li>Control de accesos</li>
+                    <li>Uso adecuado de recursos tecnológicos</li>
+                </ul>
+                <h3>Acceso no autorizado a equipos</h3>
+                <p>El acceso ilegal a computadoras puede provocar pérdida de información, fraude o robo de identidad.</p>
+                <p>Los artículos 367 al 370 del Código Penal Federal establecen sanciones por el robo de equipos de cómputo.</p>
+            </section>
+
+            <section>
+                <h3>Integrantes:</h3>
+                <ul>
+                    <li>Monica Guadalupe Ramirez Antonio</li>
+                    <li>Elerh Alejandro Ucan Landeros</li>
+                    <li>Valeria Guadalupe Noh Couoh</li>
+                    <li>Lilia Alejandra Pech Martinez</li>
+                    <li>Diana Jaqueline Ciau Noh</li>
+                    <li>Nelsy Jaqueline Gutierrez Angulo</li>
+                </ul>
+            </section>
+        </div>
+    </div>
+
+
+    <script>
+    function cambiarSeccion(idSeccion, botonPresionado) {
+        var contenedores = document.querySelectorAll('.contenedor-archivo-fuera');
+        contenedores.forEach(function(c) {
+            c.classList.remove('visible');
+        });
+
+        document.getElementById(idSeccion).classList.add('visible');
+
+        var botones = document.querySelectorAll('.btn-interfaz-principal');
+        botones.forEach(function(b) {
+            b.classList.remove('activo');
+        });
+        botonPresionado.classList.add('activo');
+
+        window.scrollTo({top: 0, behavior: 'smooth'});
+    }
+    </script>
+
+</body>
+</html>  

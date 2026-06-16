@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Mapa Conceptual - Delitos Informáticos</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f6f9;
+    text-align:center;
+}
+
+h1{
+    margin-top:20px;
+}
+
+.mapa{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    margin-top:40px;
+}
+
+.nivel{
+    display:flex;
+    justify-content:center;
+    margin:20px;
+    gap:20px;
+}
+
+.caja{
+    background:white;
+    border:2px solid #2c3e50;
+    border-radius:10px;
+    padding:15px;
+    width:180px;
+    box-shadow:2px 2px 5px rgba(0,0,0,0.2);
+}
+
+.principal{
+    background:#2c3e50;
+    color:white;
+    font-weight:bold;
+}
+
+.linea{
+    width:2px;
+    height:25px;
+    background:#2c3e50;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Mapa Conceptual: Delitos Informáticos</h1>
+
+<div class="mapa">
+
+    <div class="caja principal">
+        Delitos Informáticos
+    </div>
+
+    <div class="linea"></div>
+
+    <div class="nivel">
+        <div class="caja">Acceso no autorizado<br>(Hackeo)</div>
+        <div class="caja">Robo de datos<br>personales</div>
+        <div class="caja">Fraude informático</div>
+    </div>
+
+    <div class="linea"></div>
+
+    <div class="nivel">
+        <div class="caja">Phishing</div>
+        <div class="caja">Distribución de malware</div>
+        <div class="caja">Suplantación de identidad</div>
+    </div>
+
+    <div class="linea"></div>
+
+    <div class="nivel">
+        <div class="caja">Violación de privacidad</div>
+        <div class="caja">Piratería de software</div>
+    </div>
+
+</div>
+
+</body>
+</html>

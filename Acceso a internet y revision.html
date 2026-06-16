@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Políticas de Red</title>
+<style>
+
+        /* Importar una fuente estilo arcade/videojuegos */
+
+        @import url('https://googleapis.com');
+ 
+        body { 
+
+            font-family: 'Ubuntu', sans-serif; 
+
+            line-height: 1.6; 
+
+            color: #ffffff; 
+
+            background-color: #002244; 
+
+            /* Fondo de cuadrícula retro estilo Green Hill / Marble Zone */
+
+            background-image: 
+
+                linear-gradient(rgba(0, 44, 116, 0.4) 2px, transparent 2px),
+
+                linear-gradient(90deg, rgba(0, 44, 116, 0.4) 2px, transparent 2px);
+
+            background-size: 40px 40px;
+
+            max-width: 900px; 
+
+            margin: 0 auto; 
+
+            padding: 40px 20px; 
+
+        }
+ 
+        /* Título principal al estilo del logo de SEGA/Sonic */
+
+        h2 { 
+
+            font-family: 'Press Start 2P', cursive;
+
+            font-size: 1.2rem;
+
+            color: #0054b4; 
+
+            text-align: center;
+
+            background: #ffffff;
+
+            padding: 25px;
+
+            border: 6px solid #e1b300; /* Dorado Anillo */
+
+            box-shadow: 8px 8px 0px #000000;
+
+            border-radius: 12px;
+
+            line-height: 1.8;
+
+            margin-bottom: 50px;
+
+            text-shadow: 2px 2px #000;
+
+            -webkit-text-stroke: 1px #000;
+
+            color: #0099ff;
+
+        }
+ 
+        /* Contenedores de políticas como "Niveles/Actos" del juego */
+
+        ul { list-style-type: none; padding: 0; }
+
+        li { 
+
+            margin-bottom: 40px; 
+
+            background: #0033aa; 
+
+            padding: 30px; 
+
+            border: 4px solid #ffffff;
+
+            border-radius: 20px;
+
+            box-shadow: 10px 10px 0px #e1b300; /* Sombra dorada */
+
+            position: relative;
+
+            overflow: hidden;
+
+        }
+ 
+        /* Decoración de zona de velocidad en las esquinas */
+
+        li::before {
+
+            content: "ACT";
+
+            position: absolute;
+
+            top: 10px;
+
+            right: 20px;
+
+            font-family: 'Press Start 2P', cursive;
+
+            color: #e1b300;
+
+            font-size: 0.8rem;
+
+            opacity: 0.7;
+
+        }
+ 
+        /* Títulos de las políticas */
+
+        h3 { 
+
+            font-family: 'Press Start 2P', cursive;
+
+            color: #ffffff; 
+
+            font-size: 1rem;
+
+            margin-top: 0;
+
+            background: #e1b300;
+
+            display: inline-block;
+
+            padding: 8px 15px;
+
+            border-radius: 8px;
+
+            box-shadow: 3px 3px 0px #000;
+
+            text-shadow: 2px 2px #000;
+
+        }
+ 
+        /* Etiquetas de las secciones internas */
+
+        .section-title { 
+
+            font-family: 'Press Start 2P', cursive;
+
+            font-size: 0.65rem; 
+
+            color: #00ffcc; /* Verde brillante Chaos Emerald */
+
+            display: block; 
+
+            margin-top: 20px; 
+
+            margin-bottom: 5px;
+
+            text-shadow: 1px 1px #000;
+
+        }
+ 
+        /* Textos explicativos */
+
+        p {
+
+            background: rgba(0, 0, 0, 0.4);
+
+            padding: 15px;
+
+            border-radius: 8px;
+
+            border-left: 4px solid #00ffcc;
+
+            margin: 5px 0 15px 0;
+
+        }
+ 
+        /* Un pequeño detalle visual simulando los anillos de Sonic */
+
+        .ring-icon {
+
+            color: #e1b300;
+
+            font-weight: bold;
+
+            display: inline-block;
+
+            margin-right: 5px;
+
+            animation: spin 1s linear infinite;
+
+        }
+ 
+        @keyframes spin {
+
+            0% { transform: rotateY(0deg); }
+
+            100% { transform: rotateY(360deg); }
+
+        }
+</style>
+</head>
+<body>
+ 
+    <h2>B. ENUMERACIÓN DE LAS POLÍTICAS APLICABLES A LOS SERVICIOS DE INTERNET Y CORREO ELECTRÓNICO DE UNA ORGANIZACIÓN.</h2>
+ 
+    <ul>
+<li>
+<h3><span class="ring-icon">◯</span> ZONE 1: Acceso a Internet</h3>
+<span class="section-title">» Definición Ampliada</span>
+<p>Es el marco operativo y normativo fundamental de la organización que gestiona los privilegios de navegación web para todos los colaboradores. Establece con absoluta precisión técnica qué categorías de sitios web están permitidas, las franjas horarias habilitadas para conexiones externas, las limitaciones de ancho de banda por departamento y los sistemas automáticos de filtrado de contenido para blindar la red contra intrusiones externas.</p>
+<span class="section-title">» Ejemplo Corporativo</span>
+<p>La compañía despliega un firewall perimetral de última generación que bloquea activamente plataformas de streaming de video, videojuegos en línea y servicios de almacenamiento en la nube no aprobados (Shadow IT). Se definen perfiles según el rol: el departamento de Comunicación tiene acceso abierto a redes sociales para gestión de la marca, mientras que el área de Contabilidad cuenta con una lista blanca estrictamente limitada a portales financieros y regulatorios del gobierno.</p>
+<span class="section-title">» Relación con la Vida Real e Impacto</span>
+<p>En el entorno de trabajo diario, esto actúa como una barrera contra el malware de propagación rápida. Si un empleado pulsa un enlace engañoso de Phishing o descarga archivos de una página no autorizada, la política de bloqueo impide la descarga del código malicioso. Sin este control, un Ransomware podría infectar un equipo y expandirse a toda la velocidad por la red corporativa, cifrando servidores críticos y deteniendo las operaciones de la empresa de forma indefinida.</p>
+</li>
+<li>
+<h3><span class="ring-icon">◯</span> ZONE 2: Revisión de Accesos</h3>
+<span class="section-title">» Definición Ampliada</span>
+<p>Se refiere al proceso de auditoría y análisis sistemático de los registros de tráfico (logs) generados de manera continua por la infraestructura de red. Esta política faculta formalmente al equipo de Seguridad Informática para revisar el historial de conexiones de los dispositivos conectados, identificar anomalías en el volumen de datos transferidos, mitigar amenazas internas y asegurar que los recursos de red se usen con fines estrictamente profesionales.</p>
+<span class="section-title">» Ejemplo Corporativo</span>
+<p>El administrador de sistemas realiza una revisión semanal mediante tableros de control centralizados (SIEM). Si el sistema detecta que una computadora del área administrativa está realizando peticiones de conexión a las 3:00 AM hacia servidores ubicados en el extranjero, o transmitiendo lotes masivos de archivos de varios gigabytes de manera inusual, se activa una alerta automática de seguridad y se aísla preventivamente el equipo.</p>
+<span class="section-title">» Relación con la Vida Real e Impacto</span>
+<p>Esta política funciona exactamente como un sistema de cámaras de seguridad dentro de las bóvedas de una organización. Si un empleado malintencionado intenta extraer bases de datos confidenciales o propiedad intelectual para venderla a la competencia, la revisión de accesos genera una pista de auditoría imborrable. Esto permite identificar el dispositivo de origen, la hora exacta y el destino de la información, sirviendo como evidencia legal contundente para despidos justificados o acciones legales.</p>
+</li>
+</ul>
+ 
+</body>
+</html>
+
+ 

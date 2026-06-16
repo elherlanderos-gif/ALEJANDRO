@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bitácoras de Acceso a los Buzones de Correo</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#f4f7fc;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(135deg,#1e3c72,#2a5298);
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+header h1{
+    font-family:'Roboto Slab', serif;
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:1.2rem;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+    padding:30px 0;
+}
+
+.card{
+    background:white;
+    margin-bottom:25px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+h2{
+    color:#1e3c72;
+    margin-bottom:15px;
+    border-left:6px solid #2a5298;
+    padding-left:10px;
+    font-family:'Roboto Slab', serif;
+}
+
+p{
+    text-align:justify;
+}
+
+ul{
+    padding-left:25px;
+}
+
+li{
+    margin-bottom:10px;
+}
+
+.tabla{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+}
+
+.tabla th{
+    background:#1e3c72;
+    color:white;
+    padding:12px;
+}
+
+.tabla td{
+    border:1px solid #ddd;
+    padding:12px;
+}
+
+.tabla tr:nth-child(even){
+    background:#f1f5ff;
+}
+
+.destacado{
+    background:#e8f0ff;
+    padding:15px;
+    border-left:5px solid #2a5298;
+    border-radius:10px;
+}
+
+footer{
+    background:#1e3c72;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:20px;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Bitácoras de Acceso a los Buzones de Correo</h1>
+    <p>Control y registro de actividades en cuentas de correo electrónico</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>¿Qué son las bitácoras de acceso?</h2>
+        <p>
+            Las bitácoras de acceso son registros electrónicos que almacenan información
+            sobre las actividades realizadas dentro de un buzón de correo electrónico.
+            Permiten monitorear quién accede a la cuenta, cuándo lo hace y desde qué dispositivo
+            o ubicación se realizó el acceso.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Importancia</h2>
+        <div class="destacado">
+            Las bitácoras ayudan a detectar accesos no autorizados, fortalecer la seguridad
+            informática y garantizar la integridad de la información almacenada en los correos electrónicos.
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Información que registran</h2>
+        <ul>
+            <li>Fecha y hora de acceso.</li>
+            <li>Dirección IP del usuario.</li>
+            <li>Ubicación aproximada del acceso.</li>
+            <li>Dispositivo utilizado.</li>
+            <li>Navegador o aplicación empleada.</li>
+            <li>Intentos fallidos de inicio de sesión.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Ejemplo de Bitácora</h2>
+
+        <table class="tabla">
+            <tr>
+                <th>Fecha</th>
+                <th>Hora</th>
+                <th>Usuario</th>
+                <th>IP</th>
+                <th>Estado</th>
+            </tr>
+
+            <tr>
+                <td>09/06/2026</td>
+                <td>08:15</td>
+                <td>usuario@correo.com</td>
+                <td>192.168.1.15</td>
+                <td>Acceso Exitoso</td>
+            </tr>
+
+            <tr>
+                <td>09/06/2026</td>
+                <td>10:30</td>
+                <td>usuario@correo.com</td>
+                <td>192.168.1.18</td>
+                <td>Intento Fallido</td>
+            </tr>
+
+            <tr>
+                <td>09/06/2026</td>
+                <td>14:20</td>
+                <td>usuario@correo.com</td>
+                <td>192.168.1.20</td>
+                <td>Acceso Exitoso</td>
+            </tr>
+        </table>
+
+    </div>
+
+    <div class="card">
+        <h2>Beneficios</h2>
+        <ul>
+            <li>Monitoreo de actividades sospechosas.</li>
+            <li>Protección contra accesos no autorizados.</li>
+            <li>Auditoría de cuentas de correo.</li>
+            <li>Cumplimiento de políticas de seguridad.</li>
+            <li>Seguimiento de incidentes informáticos.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>RESUMEN</h2>
+        <p>
+            Las bitácoras de acceso a los buzones de correo son una herramienta esencial
+            para la seguridad informática. Gracias a estos registros es posible supervisar
+            la actividad de las cuentas, detectar amenazas y mantener protegida la información
+            de los usuarios y organizaciones.
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    <p>Bitácoras de Acceso a los Buzones de Correo | Seguridad Informática</p>
+</footer>
+
+</body>
+</html>

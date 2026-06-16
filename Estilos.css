@@ -1,0 +1,250 @@
+/* ===================== GENERAL ===================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #222;
+    line-height: 1.6;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* ===================== MENU ===================== */
+nav {
+    background: #002244;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* ===================== HEADER ===================== */
+header {
+    background: linear-gradient(135deg, #003366, #00509e);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+/* ===================== SECCIONES ===================== */
+section {
+    background: white;
+    margin: 25px auto;
+    padding: 25px;
+    width: 90%;
+    border-radius: 15px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #003366;
+    margin-bottom: 15px;
+    border-left: 6px solid #00509e;
+    padding-left: 10px;
+}
+
+h3 {
+    color: #00509e;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+ul {
+    margin-left: 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table, th, td {
+    border: 1px solid #444;
+}
+
+th {
+    background: #003366;
+    color: white;
+}
+
+th, td {
+    padding: 10px;
+}
+
+.caja {
+    background: #eef4ff;
+    padding: 15px;
+    border-left: 6px solid #003366;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+/* ===================== MAPA MENTAL ===================== */
+.mind-map-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 1200px;
+    height: 850px;
+    margin: auto;
+}
+
+.node-central {
+    background: #1e293b;
+    color: white;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-weight: bold;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 50;
+}
+
+.node {
+    position: absolute;
+    background: white;
+    width: 220px;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.benefit-node {
+    border-top: 5px solid #10b981;
+}
+
+.fault-node {
+    border-top: 5px solid #ef4444;
+}
+
+.b1 { top: 40px; left: 120px; }
+.b2 { top: 250px; left: 20px; }
+.b3 { bottom: 250px; left: 20px; }
+.b4 { bottom: 40px; left: 120px; }
+
+.f1 { top: 40px; right: 120px; }
+.f2 { top: 250px; right: 20px; }
+.f3 { bottom: 250px; right: 20px; }
+.f4 { bottom: 40px; right: 120px; }
+
+.svg-lines {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.svg-lines line {
+    stroke: #94a3b8;
+    stroke-width: 2;
+    stroke-dasharray: 8;
+}
+
+.law-tag {
+    display: inline-block;
+    margin-top: 10px;
+    background: #dbeafe;
+    color: #1d4ed8;
+    padding: 4px 8px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* ===================== PERIODICO ===================== */
+.noticia {
+    background: #fff;
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.noticia img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.fecha {
+    color: gray;
+    font-size: 14px;
+}
+
+/* ===================== FOOTER ===================== */
+footer {
+    background: #002244;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* ===================== RESPONSIVE ===================== */
+@media(max-width: 1200px) {
+    .mind-map-wrapper {
+        height: auto;
+    }
+
+    .node {
+        position: static;
+        width: 100%;
+        margin: 15px 0;
+    }
+
+    .node-central {
+        position: static;
+        transform: none;
+        margin: 20px auto;
+    }
+
+    .svg-lines {
+        display: none;
+    }
+}
